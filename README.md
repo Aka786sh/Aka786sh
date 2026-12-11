@@ -1,6 +1,21 @@
-# 💫 About Me:
-👋 Hi, I’m Abhishek Srivastava<br>👀 I’m interested in ...Error Solve And Problem Solving...?<br>🌱 I’m currently learning ...Java With Android......!<br>💞️ I’m looking to collaborate on ...Software Developer And Cyber Security Experts ......______________________<br>📫 How to reach me ...Money Is The Best Power Of Life
+👋 Hi, I'm **Abhishek Srivastava**  
+💻 Full Stack Developer | Java Developer | Tech Enthusiast
 
+🚀 Passionate about building real-world applications and solving complex problems.
+
+👀 Interested in Software Development, Problem Solving, Cyber Security & New Technologies.
+
+🌱 Currently exploring Java, Spring Boot, Android Development & Full Stack Technologies.
+
+🛠️ Tech Stack: Java | JavaScript | TypeScript | Angular | React | Spring Boot | SQL | HTML | CSS
+
+🤝 Open to collaborating on exciting software development projects and innovative ideas.
+
+🎯 Goal: Learn, Build, Innovate & Grow as a Software Engineer.
+
+📫 Let's connect, collaborate and create something amazing!
+
+⚡ *Code. Debug. Learn. Repeat.*
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Abhishek Srivastava) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/stalker_abhishek_0208) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abhishek-srivastava-60b086208/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhisheksrivastava8777@gmail.com) 
